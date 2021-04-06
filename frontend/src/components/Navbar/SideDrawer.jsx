@@ -16,7 +16,7 @@ import {
   VStack,
 } from '@chakra-ui/react';
 import { CgMenuGridO } from 'react-icons/cg';
-import ProfileMenu from '../ProfileMenu/ProfileMenu';
+import ProfileMenu from './ProfileMenu';
 import { AiOutlineSearch } from 'react-icons/ai';
 
 const sideDrawer = () => {

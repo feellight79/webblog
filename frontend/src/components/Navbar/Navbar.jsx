@@ -10,8 +10,9 @@ import {
   Link,
   Text,
 } from '@chakra-ui/react';
-import ProfileMenu from './ProfileMenu/ProfileMenu';
-import SideDrawer from './SideDrawer/SideDrawer';
+
+import ProfileMenu from './ProfileMenu';
+import SideDrawer from './SideDrawer';
 
 const Navbar = () => {
   return (
